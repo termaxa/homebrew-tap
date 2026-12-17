@@ -1,22 +1,22 @@
 class Termaxa < Formula
   desc "Cooperative gate for the shell commands AI coding agents run"
   homepage "https://termaxa.com"
-  version "0.27.0"
+  version "0.28.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/termaxa/termaxa/releases/download/v0.27.0/termaxa-macos-arm64"
-      sha256 "66d7cc501bf09cf8d7d09e63c577566cfc448e1a58894a123e8c19bdc635d3af"
+      url "https://github.com/termaxa/termaxa/releases/download/v0.28.0/termaxa-macos-arm64"
+      sha256 "6b82744308cb482e925abe31d1a562fd507bfc6b994674b348e541385fe77cc1"
     else
-      url "https://github.com/termaxa/termaxa/releases/download/v0.27.0/termaxa-macos-x86_64"
-      sha256 "16d72652cf7ea86cb6aecb0059b1c72f45e6aa9f7ec4c531b125da1afcb4c170"
+      url "https://github.com/termaxa/termaxa/releases/download/v0.28.0/termaxa-macos-x86_64"
+      sha256 "5dda12e2792de42c7917333d84520f719cd112617f42b963fe26791037d74118"
     end
   end
 
   on_linux do
-    url "https://github.com/termaxa/termaxa/releases/download/v0.27.0/termaxa-linux-x86_64"
-    sha256 "aaa512368431ba75398b36f344784287fa5f04944fbbef067e8b2e2a17edffbc"
+    url "https://github.com/termaxa/termaxa/releases/download/v0.28.0/termaxa-linux-x86_64"
+    sha256 "6dab05e485810144e2c3fff16871b30147e04b24b729c8be3cc9661ac6a4b84a"
   end
 
   def install
