@@ -1,5 +1,5 @@
 class Termaxa < Formula
-  desc "Cooperative gate for the shell commands AI coding agents run"
+  desc "Stops destructive commands from AI coding agents, with backups you can undo"
   homepage "https://termaxa.com"
   version "0.29.0"
   license any_of: ["MIT", "Apache-2.0"]
