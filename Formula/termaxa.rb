@@ -1,22 +1,22 @@
 class Termaxa < Formula
   desc "Stops destructive commands from AI coding agents, with backups you can undo"
   homepage "https://termaxa.com"
-  version "0.30.3"
+  version "0.30.4"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/termaxa/termaxa/releases/download/v0.30.3/termaxa-macos-arm64"
-      sha256 "ab2844cd0348542ae50e4647c114c822e8d8a9a88361800739d0f3aab8de0837"
+      url "https://github.com/termaxa/termaxa/releases/download/v0.30.4/termaxa-macos-arm64"
+      sha256 "32b42c24013878e27e31511c0829996726425d3f9910ee64976a1cd56a3cb989"
     else
-      url "https://github.com/termaxa/termaxa/releases/download/v0.30.3/termaxa-macos-x86_64"
-      sha256 "965019d418e1838eeff1665ec9e2c019c5e3bb95e2f1b9e1e10d69388deb8981"
+      url "https://github.com/termaxa/termaxa/releases/download/v0.30.4/termaxa-macos-x86_64"
+      sha256 "2e6bd7411cf26fb5f83cf525d09d0057c70b0cdb46341c737f70f7f397cdec5f"
     end
   end
 
   on_linux do
-    url "https://github.com/termaxa/termaxa/releases/download/v0.30.3/termaxa-linux-x86_64"
-    sha256 "5d3a5a0f3664c60a7361df5c6cf69f80bf8a80aac812cc97bfd82a5ec1088620"
+    url "https://github.com/termaxa/termaxa/releases/download/v0.30.4/termaxa-linux-x86_64"
+    sha256 "bfe4254672d682856cf2297bca2cea547ae1278b2a8ea5f222d502d881aa0199"
   end
 
   def install
